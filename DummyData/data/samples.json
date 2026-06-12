@@ -1,0 +1,84 @@
+{
+  "samples": [
+    {
+      "avgProductionTime": 120.0,
+      "id": "S-001",
+      "name": "실리콘 웨이퍼-8인치",
+      "reservedQty": 45,
+      "stock": 150,
+      "yield": 0.92
+    },
+    {
+      "avgProductionTime": 180.0,
+      "id": "S-002",
+      "name": "실리콘 웨이퍼-12인치",
+      "reservedQty": 12,
+      "stock": 80,
+      "yield": 0.88
+    },
+    {
+      "avgProductionTime": 240.0,
+      "id": "S-003",
+      "name": "GaAs 에피택셜 기판",
+      "reservedQty": 10,
+      "stock": 50,
+      "yield": 0.75
+    },
+    {
+      "avgProductionTime": 300.0,
+      "id": "S-004",
+      "name": "SiC 파워 웨이퍼",
+      "reservedQty": 0,
+      "stock": 10,
+      "yield": 0.7
+    },
+    {
+      "avgProductionTime": 360.0,
+      "id": "S-005",
+      "name": "질화갈륨(GaN) 기판",
+      "reservedQty": 0,
+      "stock": 5,
+      "yield": 0.65
+    },
+    {
+      "avgProductionTime": 90.0,
+      "id": "S-006",
+      "name": "MOSFET 테스트 칩",
+      "reservedQty": 30,
+      "stock": 200,
+      "yield": 0.95
+    },
+    {
+      "avgProductionTime": 150.0,
+      "id": "S-007",
+      "name": "CMOS 이미지 센서",
+      "reservedQty": 15,
+      "stock": 100,
+      "yield": 0.9
+    },
+    {
+      "avgProductionTime": 420.0,
+      "id": "S-008",
+      "name": "RF MEMS 소자",
+      "reservedQty": 0,
+      "stock": 3,
+      "yield": 0.6
+    },
+    {
+      "avgProductionTime": 200.0,
+      "id": "S-009",
+      "name": "파워 IC 시료",
+      "reservedQty": 8,
+      "stock": 60,
+      "yield": 0.82
+    },
+    {
+      "avgProductionTime": 110.0,
+      "id": "S-010",
+      "name": "광소자(LED) 기판",
+      "reservedQty": 10,
+      "stock": 120,
+      "yield": 0.93
+    }
+  ]
+}

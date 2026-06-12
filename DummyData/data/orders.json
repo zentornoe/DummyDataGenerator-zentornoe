@@ -1,0 +1,244 @@
+{
+  "orders": [
+    {
+      "createdAt": "2026-05-01T09:15:00",
+      "customerName": "ABC 연구소",
+      "id": "ORD-20260501-0001",
+      "quantity": 10,
+      "sampleId": "S-001",
+      "status": "RELEASE"
+    },
+    {
+      "createdAt": "2026-05-10T10:30:00",
+      "customerName": "XYZ 팹리스",
+      "id": "ORD-20260510-0001",
+      "quantity": 5,
+      "sampleId": "S-002",
+      "status": "RELEASE"
+    },
+    {
+      "createdAt": "2026-05-15T13:00:00",
+      "customerName": "서울대 연구실",
+      "id": "ORD-20260515-0001",
+      "quantity": 8,
+      "sampleId": "S-003",
+      "status": "RELEASE"
+    },
+    {
+      "createdAt": "2026-05-20T11:20:00",
+      "customerName": "카이스트 반도체연구소",
+      "id": "ORD-20260520-0001",
+      "quantity": 20,
+      "sampleId": "S-006",
+      "status": "RELEASE"
+    },
+    {
+      "createdAt": "2026-05-25T14:45:00",
+      "customerName": "삼성전자 R&D",
+      "id": "ORD-20260525-0001",
+      "quantity": 15,
+      "sampleId": "S-001",
+      "status": "RELEASE"
+    },
+    {
+      "createdAt": "2026-05-28T09:00:00",
+      "customerName": "LG이노텍",
+      "id": "ORD-20260528-0001",
+      "quantity": 12,
+      "sampleId": "S-007",
+      "status": "RELEASE"
+    },
+    {
+      "createdAt": "2026-06-01T10:10:00",
+      "customerName": "현대자동차 연구소",
+      "id": "ORD-20260601-0001",
+      "quantity": 6,
+      "sampleId": "S-004",
+      "status": "RELEASE"
+    },
+    {
+      "createdAt": "2026-06-03T15:30:00",
+      "customerName": "포항공과대학교",
+      "id": "ORD-20260603-0001",
+      "quantity": 25,
+      "sampleId": "S-010",
+      "status": "RELEASE"
+    },
+    {
+      "createdAt": "2026-06-05T08:50:00",
+      "customerName": "SK하이닉스",
+      "id": "ORD-20260605-0001",
+      "quantity": 10,
+      "sampleId": "S-009",
+      "status": "RELEASE"
+    },
+    {
+      "createdAt": "2026-06-07T11:40:00",
+      "customerName": "인텔코리아",
+      "id": "ORD-20260607-0001",
+      "quantity": 8,
+      "sampleId": "S-002",
+      "status": "RELEASE"
+    },
+    {
+      "createdAt": "2026-05-20T14:00:00",
+      "customerName": "해외 연구기관",
+      "id": "ORD-20260520-0002",
+      "quantity": 100,
+      "sampleId": "S-005",
+      "status": "REJECTED"
+    },
+    {
+      "createdAt": "2026-06-01T16:30:00",
+      "customerName": "미등록 업체",
+      "id": "ORD-20260601-0002",
+      "quantity": 50,
+      "sampleId": "S-008",
+      "status": "REJECTED"
+    },
+    {
+      "createdAt": "2026-06-08T09:00:00",
+      "customerName": "중소기업 A",
+      "id": "ORD-20260608-0001",
+      "quantity": 30,
+      "sampleId": "S-004",
+      "status": "REJECTED"
+    },
+    {
+      "createdAt": "2026-06-09T09:00:00",
+      "customerName": "연세대 나노연구실",
+      "id": "ORD-20260609-0001",
+      "quantity": 20,
+      "sampleId": "S-001",
+      "status": "CONFIRMED"
+    },
+    {
+      "createdAt": "2026-06-09T11:00:00",
+      "customerName": "고려대 전자연구소",
+      "id": "ORD-20260609-0002",
+      "quantity": 30,
+      "sampleId": "S-006",
+      "status": "CONFIRMED"
+    },
+    {
+      "createdAt": "2026-06-10T10:00:00",
+      "customerName": "서울대 반도체연구소",
+      "id": "ORD-20260610-0001",
+      "quantity": 15,
+      "sampleId": "S-007",
+      "status": "CONFIRMED"
+    },
+    {
+      "createdAt": "2026-06-10T14:00:00",
+      "customerName": "부산대 연구실",
+      "id": "ORD-20260610-0002",
+      "quantity": 10,
+      "sampleId": "S-010",
+      "status": "CONFIRMED"
+    },
+    {
+      "createdAt": "2026-06-11T09:30:00",
+      "customerName": "TSMC코리아",
+      "id": "ORD-20260611-0001",
+      "quantity": 12,
+      "sampleId": "S-002",
+      "status": "CONFIRMED"
+    },
+    {
+      "createdAt": "2026-06-11T11:00:00",
+      "customerName": "삼성SDI",
+      "id": "ORD-20260611-0002",
+      "quantity": 8,
+      "sampleId": "S-009",
+      "status": "CONFIRMED"
+    },
+    {
+      "createdAt": "2026-06-11T13:00:00",
+      "customerName": "LG전자 연구소",
+      "id": "ORD-20260611-0003",
+      "quantity": 25,
+      "sampleId": "S-001",
+      "status": "CONFIRMED"
+    },
+    {
+      "createdAt": "2026-06-12T09:00:00",
+      "customerName": "한국전자통신연구원",
+      "id": "ORD-20260612-0001",
+      "quantity": 10,
+      "sampleId": "S-003",
+      "status": "CONFIRMED"
+    },
+    {
+      "createdAt": "2026-06-10T16:00:00",
+      "customerName": "ETRI",
+      "id": "ORD-20260610-0003",
+      "quantity": 15,
+      "sampleId": "S-005",
+      "status": "PRODUCING"
+    },
+    {
+      "createdAt": "2026-06-11T14:00:00",
+      "customerName": "광운대 연구실",
+      "id": "ORD-20260611-0004",
+      "quantity": 10,
+      "sampleId": "S-008",
+      "status": "PRODUCING"
+    },
+    {
+      "createdAt": "2026-06-11T15:30:00",
+      "customerName": "삼성전기",
+      "id": "ORD-20260611-0005",
+      "quantity": 25,
+      "sampleId": "S-004",
+      "status": "PRODUCING"
+    },
+    {
+      "createdAt": "2026-06-12T10:00:00",
+      "customerName": "포스텍",
+      "id": "ORD-20260612-0002",
+      "quantity": 12,
+      "sampleId": "S-005",
+      "status": "PRODUCING"
+    },
+    {
+      "createdAt": "2026-06-12T10:30:00",
+      "customerName": "한국과학기술원",
+      "id": "ORD-20260612-0003",
+      "quantity": 30,
+      "sampleId": "S-001",
+      "status": "RESERVED"
+    },
+    {
+      "createdAt": "2026-06-12T11:00:00",
+      "customerName": "삼성전자 화성캠퍼스",
+      "id": "ORD-20260612-0004",
+      "quantity": 50,
+      "sampleId": "S-006",
+      "status": "RESERVED"
+    },
+    {
+      "createdAt": "2026-06-12T11:30:00",
+      "customerName": "LG전자 연구소",
+      "id": "ORD-20260612-0005",
+      "quantity": 20,
+      "sampleId": "S-007",
+      "status": "RESERVED"
+    },
+    {
+      "createdAt": "2026-06-12T12:00:00",
+      "customerName": "세종대 반도체연구실",
+      "id": "ORD-20260612-0006",
+      "quantity": 8,
+      "sampleId": "S-003",
+      "status": "RESERVED"
+    },
+    {
+      "createdAt": "2026-06-12T12:30:00",
+      "customerName": "연세대 광전자연구실",
+      "id": "ORD-20260612-0007",
+      "quantity": 15,
+      "sampleId": "S-010",
+      "status": "RESERVED"
+    }
+  ]
+}
